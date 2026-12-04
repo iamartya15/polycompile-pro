@@ -1,5 +1,8 @@
 # PolyCompile Pro
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)
+
+**🔴 Live demo: [polycompile-pro.onrender.com](https://polycompile-pro.onrender.com)**
 A universal online compiler: write code in 13 languages in one Monaco editor, run it through a real code-execution provider (Judge0 CE by default — see the provider note below) via a local Node backend, visualize real compiler phases for JavaScript/TypeScript, and use Gemini-powered AI tools (error explanation, code explanation, conversion, complexity, flowcharts) — with honest status everywhere: nothing is simulated, and unverified features say so.
 
 ## Architecture
@@ -90,3 +93,14 @@ See `docs/FINAL-REPORT.md` (limitations + prioritized next steps). Short version
 Keep development tunnels private by default. `npm run dev` serves readable source modules and exposes the local API proxy; it is not a public deployment mode. If a tunnel is made public, anonymous visitors can discover the UI and may consume execution/provider quota unless `DEMO_ACCESS_TOKEN` is configured. Set that token in the server environment and send it as `Authorization: Bearer <token>` for execution and AI requests. Never commit `.env` or paste a Gemini key into chat. For public sharing, build the client and serve the production output behind an HTTPS reverse proxy with the token gate enabled.
 
 The server health endpoint intentionally returns only `ok` and `service` by default. Set `EXPOSE_DIAGNOSTICS=true` only on a private local instance when detailed provider diagnostics are needed.
+
+## Author
+
+**Amartya Kushwaha** — final-year B.Tech CSE (AI & ML), R.R. Institute of Modern Technology, Lucknow.
+
+- GitHub: [@iamartya15](https://github.com/iamartya15)
+- LinkedIn: [Amartya Kushwaha](https://www.linkedin.com/in/amartya-kushwaha-70204832b)
+
+## License
+
+See [LICENSE](LICENSE) for the license terms.
